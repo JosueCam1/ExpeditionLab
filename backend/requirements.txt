@@ -1,0 +1,6 @@
+fastapi
+sqlmodel
+uvicorn[standard]
+bcrypt
+python-jose[cryptography]
+python-dotenv
